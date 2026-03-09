@@ -1,0 +1,72 @@
+{
+    "name": "coolxitech/deltaforce",
+    "description": "三角洲行动API",
+    "type": "project",
+    "version": "1.5.2",
+    "keywords": [
+        "deltaforce",
+        "thinkphp",
+        "api"
+    ],
+    "homepage": "https://www.kuxi.tech/",
+    "license": "CC-BY-NC-SA-4.0",
+    "authors": [
+        {
+            "name": "酷曦科技",
+            "email": "admin@kuxi.tech"
+        }
+    ],
+    "require": {
+        "php": ">=8.0.0",
+        "topthink/framework": "^8.0",
+        "topthink/think-orm": "^3.0|^4.0",
+        "topthink/think-filesystem": "^2.0",
+        "guzzlehttp/guzzle": "^7.9",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "topthink/think-dumper": "^1.0",
+        "topthink/think-trace": "^1.0",
+        "friendsofphp/php-cs-fixer": "^3.75"
+    },
+    "autoload": {
+        "psr-4": {
+            "app\\": "app"
+        },
+        "psr-0": {
+            "": "extend/"
+        }
+    },
+    "config": {
+        "preferred-install": "dist"
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "@php think service:discover",
+            "@php think vendor:publish"
+        ]
+    },
+    "repositories": [
+        {
+            "description": "官方镜像",
+            "type": "composer",
+            "url": "https://repo.packagist.org",
+            "canonical": false
+        },
+        {
+            "description": "阿里云镜像",
+            "type": "composer",
+            "url": "https://mirrors.aliyun.com/composer/",
+            "canonical": false
+        },
+        {
+            "description": "腾讯云镜像",
+            "type": "composer",
+            "url": "https://mirrors.cloud.tencent.com/composer/",
+            "canonical": false
+        }
+    ],
+    "suggest": {
+        "ext-zend opcache": "*"
+    }
+}

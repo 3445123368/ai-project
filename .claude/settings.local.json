@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tail -n 50 runtime/log/*.log)"
+    ]
+  }
+}
